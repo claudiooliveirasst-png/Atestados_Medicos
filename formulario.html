@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>AG & Trading - Atestados Médicos</title>
+
+<style>
+body {
+  font-family: Arial;
+  background-color: #f2f2f2;
+}
+
+.header {
+  background: #0b5e2b;
+  color: white;
+  padding: 18px;
+  font-size: 22px;
+  text-align: center;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.card-title {
+  background: #0b5e2b;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.small {
+  font-size: 12px;
+  color: red;
+}
+
+button {
+  background: #15803d;
+  color: white;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #0f6e32;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+AG & Trading - Atestados Médicos
+</div>
+
+<div class="container">
+
+<form action="https://formsubmit.co/claudio_roberto@cargill.com" method="POST" enctype="multipart/form-data">
+
+<input type="hidden" name="_captcha" value="false">
+
+<div class="card">
+<div class="card-title">Dados do Colaborador</div>
+
+<label>* Unidade</label>
+<input type="text" name="unidade" placeholder="Digite a unidade">
+
+<label>* Matrícula</label>
+<input type="text" name="matricula" required>
+
+<div class="small">Obrigatório preencher</div>
+
+<label>* Nome do Colaborador</label>
+<input type="text" name="nome" required>
+
+<div class="small">Obrigatório preencher</div>
+
+<label>Função</label>
+<input type="text" name="funcao">
+
+</div>
+
+<div class="card">
+<div class="card-title">Informações do Atestado</div>
+
+<label>Mensagem</label>
+<textarea name="mensagem" placeholder="Caso necessário, descreva informações adicionais"></textarea>
+
+<label>Anexar ou tirar foto do Atestado</label>
+<input type="file" name="arquivo" accept="image/*" capture="environment" required>
+
+<div class="small">Obrigatório anexar o atestado</div>
+
+</div>
+
+<button type="submit">Enviar Atestado</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
